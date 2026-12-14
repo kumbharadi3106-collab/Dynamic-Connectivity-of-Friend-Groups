@@ -1,0 +1,13 @@
+Dataset_Size,Number_of_Operations,Number_of_Union_Operations,Number_of_Find_Queries,Approach,Average_Runtime_ms,Memory_Observation,Correctness
+100,100,57,43,Graph BFS,0.0218,3.21 KB (adj+comp),PASS
+100,100,57,43,Optimized DSU,0.0016,0.78 KB (parent+size),PASS
+500,500,319,181,Graph BFS,0.2745,16.48 KB (adj+comp),PASS
+500,500,319,181,Optimized DSU,0.0058,3.91 KB (parent+size),PASS
+1000,1000,621,379,Graph BFS,1.1073,32.76 KB (adj+comp),PASS
+1000,1000,621,379,Optimized DSU,0.0144,7.81 KB (parent+size),PASS
+5000,5000,3136,1864,Graph BFS,22.6543,164.35 KB (adj+comp),PASS
+5000,5000,3136,1864,Optimized DSU,0.0529,39.06 KB (parent+size),PASS
+10000,10000,6128,3872,Graph BFS,98.7750,327.02 KB (adj+comp),PASS
+10000,10000,6128,3872,Optimized DSU,0.1000,78.12 KB (parent+size),PASS
+50000,10000,6194,3806,Graph BFS,358.2626,1417.29 KB (adj+comp),PASS
+50000,10000,6194,3806,Optimized DSU,0.0880,390.62 KB (parent+size),PASS
